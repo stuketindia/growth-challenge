@@ -1,0 +1,106 @@
+{
+ "checked": "1 January 2027",
+ "lists": {
+  "Engineering and IT": [
+   {
+    "t": "SDE I Intern, Amazon (Bengaluru, Hyderabad, Chennai, Pune, Delhi)",
+    "f": "Bachelor's or Master's students in computer science or related fields, graduating in 2028",
+    "s": "sde-i-intern-amazon-university-talent-acquisition-amazon-tgkea5uj"
+   },
+   {
+    "t": "AI Research Intern, Proofpoint (Hyderabad)",
+    "f": "students in AI, computer science or software engineering",
+    "s": "ai-research-intern-proofpoint-kwtinvr7"
+   },
+   {
+    "t": "AI Factory Intern (Process Automation), DHL (Chennai)",
+    "f": "students and recent graduates in CS, AI, data science or IT",
+    "s": "intern-process-automation-dhl-u4dhrch2"
+   },
+   {
+    "t": "Full Stack Developer (Fresher), 10decoders (Madurai)",
+    "f": "BE, BTech, MCA, MSc, BCA or BSc in CS/IT; final year or 2025/2026 graduates",
+    "s": "full-stack-developer-fresher-10decoders-7cjf42se"
+   },
+   {
+    "t": "Trainee DevOps Engineer, Academian (Pune)",
+    "f": "freshers with BE, BTech, BCA or MCA in CS/IT",
+    "s": "trainee-devops-engineer-academian-cgtxph2s"
+   },
+   {
+    "t": "Robotics Intern, 3 months, 7RD (New Delhi)",
+    "f": "engineering students (software, electronics or mechanical)",
+    "s": "robotics-intern-7rd-lzpi6rdi"
+   },
+   {
+    "t": "Engineer I, Mechanical, Vertiv (Pune)",
+    "f": "BE/BTech Mechanical, 0 to 2 years of experience",
+    "s": "engineer-i-mechanical-engineering-ix-vertiv-gwiogctq"
+   }
+  ],
+  "Commerce, management, law and arts": [
+   {
+    "t": "Finance Trainee (internship), EXO Edge (Mohali)",
+    "f": "BCom, 0 to 1 year; US night shifts",
+    "s": "finance-trainee-exo-edge-5uttnsus"
+   },
+   {
+    "t": "Commercial Operations Apprentice, 12 months, Eptura (Gurugram)",
+    "f": "graduates of the last two years in business, commerce, economics or marketing. Pay in the ad: ₹21,000 a month",
+    "s": "commercial-operations-apprentice-eptura-3c7snfw6"
+   },
+   {
+    "t": "Finance Intern, SPAN (Bengaluru)",
+    "f": "MBA Finance, pursuing or just completed",
+    "s": "intern-finance-span-go7cods4"
+   },
+   {
+    "t": "HR Trainee, 6 months, Sid's Farm (Wakad, Pune)",
+    "f": "Bachelor's or Master's students and graduates in HR or business. Pay in the ad: ₹15,000 a month",
+    "s": "hr-trainee-sid-s-farm-ekkmc7au"
+   },
+   {
+    "t": "HR Onboarding Intern, 6 months, Paytm Payments Services (Noida)",
+    "f": "MBA/PGDM or a related degree, pursuing or just completed. Pay in the ad: ₹9,000 a month",
+    "s": "onboarding-bgv-intern-noida-paytm-payments-services-jt4vebyd"
+   },
+   {
+    "t": "Performance Marketing Intern, GoKwik (Gurugram)",
+    "f": "students and recent graduates in marketing, business or economics",
+    "s": "intern-performance-marketing-gokwik-commerce-solutions-pvt-ltd-mgwqoapc"
+   },
+   {
+    "t": "Reels and Content Creation Intern, iCreative Technologies (Ahmedabad)",
+    "f": "freshers of any course with a portfolio",
+    "s": "reels-content-creation-intern-icreative-technologies-aktiv-software-ou4pgymf"
+   },
+   {
+    "t": "Legal Intern, 3 months, Genrobotic Innovations (Thiruvananthapuram)",
+    "f": "LLB (three or five year); CS trainees too. Pay in the ad: ₹10,000 a month",
+    "s": "legal-intern-genrobotic-innovations-private-limited-olxnvemk"
+   }
+  ],
+  "Science and pharmacy": [
+   {
+    "t": "Trainee Chemist, Varun Beverages (Nuh, Haryana)",
+    "f": "BSc (physics, chemistry, biology), 0 to 1 year; apply by 15 January",
+    "s": "trainee-chemist-varun-beverages-ltd-2ssx2ckj"
+   },
+   {
+    "t": "Trainee, Quality, Varun Beverages (Nuh, Haryana)",
+    "f": "MSc Chemistry, 0 to 1 year; apply by 15 January",
+    "s": "trainee-quality-varun-beverages-ltd-r5hb5kip"
+   },
+   {
+    "t": "Apprentice, Pilot Plant, Piramal Pharma (Ennore, Chennai)",
+    "f": "BSc or MSc Chemistry freshers",
+    "s": "apprentice-pilot-plant-piramal-pharma-ltd-rprc2c2k"
+   },
+   {
+    "t": "Technical Trainee (testing lab), Cadila Pharmaceuticals (Udaipur)",
+    "f": "BSc, MSc, BPharm or MPharm (chemistry, biochemistry, pharmacy); entry level 0 to 2 years",
+    "s": "technical-trainee-cadila-pharmaceuticals-fe3sddwu"
+   }
+  ]
+ }
+}
