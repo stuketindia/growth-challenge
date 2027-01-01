@@ -26,8 +26,8 @@ footer{max-width:820px;margin:60px auto 40px;padding:20px 20px 0;border-top:1px 
 .reg{border:3px dashed var(--blue);border-radius:20px;padding:22px}.reg p:last-child{margin:0}#qrbox{width:190px;border:5px solid var(--ink);border-radius:20px;padding:14px;margin-bottom:14px}#qrbox svg{width:100%;height:auto;display:block}td:first-child{font-weight:600;white-space:nowrap;padding-right:18px}</style></head><body>
 <header><div class="top"><img src="../mark.png" alt="">Stuket</div><h1>Campus ambassadors: start here</h1>
 <p class="lead">Tell your classmates about Stuket, a free search for jobs and internships in India. Get your link here, register it, and you can start.</p>
-<p>It's voluntary: no pay, no fixed hours and no target you have to reach. You can stop any day. It isn't a job or an internship. You need to be a student, 18 or older, at any college in India.</p>
-<nav><a href="#code-h">1. Your code</a><a href="#register">2. Register it</a><a href="#share">3. Share</a><a href="#first">Easiest start</a><a href="#number">Your number</a><a href="#rewards">Rewards</a><a href="#rules">Rules</a><a href="#count">How we count</a></nav></header>
+<p>It's a voluntary student project next to your studies: no pay, no fixed hours and no target you have to reach. You can stop any day. You need to be a student, 18 or older, at any college in India.</p>
+<nav><a href="#code-h">1. Your code</a><a href="#register">2. Register it</a><a href="#weeks">Your four weeks</a><a href="#share">3. Share</a><a href="#first">Easiest start</a><a href="#number">Your number</a><a href="#rewards">Rewards</a><a href="#rules">Rules</a><a href="#count">How we count</a></nav></header>
 <main>
 <h2 class="s" id="code-h"><span class="step">1</span>Get your code</h2>
 <div class="code" style="margin-top:0"><div id="ask"><label for="short">Short form of your college</label><div class="row"><input id="short" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="20" placeholder="for example vssut" aria-describedby="hint"><button id="make">Get my code</button></div><p class="hint bad" id="err" role="alert"></p>
@@ -35,6 +35,12 @@ footer{max-width:820px;margin:60px auto 40px;padding:20px 20px 0;border-top:1px 
 <div id="have" hidden><label>Your code</label><p class="mine" id="mycode" style="margin:0"></p><div class="box" id="mylink" style="margin-top:12px"></div><button data-copy="mylink">Copy my link</button><p class="hint" style="margin:0">Write the code down. This page sends nothing to us. It keeps the code only in this browser. <a href="#" id="new">Make a new code</a> or <a href="#" class="other">type a code you already have</a>.</p></div></div>
 <h2 class="s" id="register"><span class="step">2</span>Register your code</h2>
 <div class="reg"><p><b>Your code counts only after you've sent this form.</b> Until then we don't know whose link it is. Your code is already filled in, and the rest takes about a minute.</p><p><a class="go off" id="form" href="#code-h" target="_blank" rel="noopener">Get your code first</a></p><p class="hint">Once the form is sent, you can start. You don't have to wait for a mail from us.</p></div>
+<h2 id="weeks">Your four weeks</h2><p>A small marketing project of your own. All four weeks are voluntary, and you can change the order.</p>
+<div class="scroll"><table class="wk"><tr><td>1. Listen</td><td>Ask ten classmates how they look for jobs and internships. Write down what surprises you, without names.</td></tr>
+<tr><td>2. Write</td><td>Write one message in your own words and put up one poster. Ask two or three friends what they'd change, then make a second version.</td></tr>
+<tr><td>3. Count</td><td>Compare your number with last week's. This page shows how many came through your link and how many through your poster. Which group, which text and which time worked?</td></tr>
+<tr><td>4. Explain</td><td>Write one page: what you tried, what worked, and what you'd do next.</td></tr></table></div>
+<p>Send your page to <a href="mailto:hello@stuket.in">hello@stuket.in</a> by 31 January, with your code in the subject. We read every page and write back what we think of it. You can show it in interviews. If you start later, take the steps faster or leave some out. The certificate needs only the 10 sign-ups.</p>
 <h2 class="s" id="share"><span class="step">3</span>Share your link</h2><p>Change the texts so they sound like you, but please leave the line in brackets in. Post only in groups where it's allowed, and only once in each.</p>
 <h3>For a class group</h3><div class="box" id="t1"></div><button data-copy="t1">Copy text</button>
 <h3>For internships</h3><div class="box" id="t2"></div><button data-copy="t2">Copy text</button>
@@ -83,7 +89,7 @@ function draw(){$('have').hidden=!code;$('ask').hidden=!!code;
  $('qrbox').hidden=!code;if(code)$('qrbox').innerHTML=svg(link('','poster'));
  document.querySelectorAll('button[data-copy]:not([data-free]),#print').forEach(b=>b.disabled=!code);number();anyLink()}
 function number(){const n=$('num');if(!nums||!nums.date)return;const v=nums.codes[code];
- n.textContent=!code?`Get or type your code in step 1, then you see your number of ${nums.date} here.`:v==null?`${code} wasn't registered yet on ${nums.date}. If you've sent the form since then, you're in the next list, on Monday.`:`${code}: ${v} sign-up${v==1?'':'s'} up to ${nums.date}.`}
+ n.textContent=!code?`Get or type your code in step 1, then you see your number of ${nums.date} here.`:v==null?`${code} wasn't registered yet on ${nums.date}. If you've sent the form since then, you're in the next list, on Monday.`:`${code}: ${v[0]} sign-up${v[0]==1?'':'s'} up to ${nums.date}`+(v[0]?`, ${v[0]-v[1]} through your link and ${v[1]} through your poster.`:'.')}
 function make(){const s=$('short').value.toLowerCase().replace(/[^a-z0-9]/g,'');
  if(s.length<2||s.length>12){$('err').textContent='The short form needs 2 to 12 letters or numbers, for example vssut.';return}
  $('err').textContent='';
