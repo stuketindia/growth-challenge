@@ -86,6 +86,7 @@ function draw(){$('have').hidden=!code;$('ask').hidden=!!code;
  const f=$('form');f.className=code?'go':'go off';f.href=code?`${FORM}?usp=pp_url&${ENTRY}=${code}`:'#code-h';f.textContent=code?`Register ${code}`:'Get your code first';
  $('t1').textContent=`Looking for an internship or a first job? Stuket puts openings from all over India into one free search. You can look without an account. With a free account, new matches come by mail once a day.\n${link()}\n${SAY}`;
  $('t2').textContent=`Internships in India on one page. Add your city and your field. It's free, and you can look without an account.\n${link('jobs?countries=in&employment_type=internship')}\n${SAY}`;
+ $('t5').textContent=`Is our college on it?\nEvery Monday there's a table of the ten colleges with the most students who passed the AI and Jobs Quiz. It's free, for every course, with a certificate for both rounds.\n1. First make a free account on Stuket. You need it for round 2: ${link()}\n2. Then take the quiz, 15 questions in 7 minutes, and write the full name of our college in "Organization Name": https://unstop.com/o/4iwyaRL?ref=col5BD6E\n${SAY}`;
  $('qrbox').hidden=!code;if(code)$('qrbox').innerHTML=svg(link('','poster'));
  document.querySelectorAll('button[data-copy]:not([data-free]),#print').forEach(b=>b.disabled=!code);number();anyLink()}
 function number(){const n=$('num');if(!nums||!nums.date)return;const v=nums.codes[code];
