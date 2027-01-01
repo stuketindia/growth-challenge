@@ -10,7 +10,7 @@ h1{font-size:clamp(34px,7vw,54px);line-height:1.05;letter-spacing:-.04em;margin:
 p,ul,ol,table{margin-bottom:14px}.lead{color:var(--grey);font-size:19px}ul,ol{padding-left:22px}li{margin-bottom:6px}a{color:var(--blue)}
 nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin:18px 0 0;font-size:15px}
 .code{border:3px solid var(--ink);border-radius:20px;padding:22px;margin-top:26px}label{font-weight:600;display:block;margin-bottom:8px}
-input{font:inherit;width:100%;padding:12px 14px;border:2px solid var(--ink);border-radius:12px;background:#fff;color:var(--ink)}input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+input,select{font:inherit;width:100%;padding:12px 14px;border:2px solid var(--ink);border-radius:12px;background:#fff;color:var(--ink)}input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 .hint{font-size:15px;color:var(--grey);margin:8px 0 0}.bad{color:#a4161a}
 .box{background:var(--soft);border-radius:14px;padding:14px 16px;margin-bottom:12px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:16px}
 button{font:inherit;font-weight:600;background:var(--ink);color:#fff;border:0;border-radius:12px;padding:10px 18px;cursor:pointer;margin:0 8px 16px 0}button:disabled{background:#8b8f99;cursor:not-allowed}
@@ -26,11 +26,14 @@ footer{max-width:820px;margin:60px auto 40px;padding:20px 20px 0;border-top:1px 
 <header><div class="top"><img src="mark.png" alt="">Stuket</div><h1>Team kit for the Growth Challenge 2027</h1>
 <p class="lead">Type your team code once. Your link, the texts, the poster and the openings below then carry it.</p>
 <div class="code"><label for="code">Your team code</label><input id="code" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="12" placeholder="for example VSSUT07" aria-describedby="hint"><p class="hint" id="hint">4 to 12 letters and numbers, no spaces. Use exactly the code you registered with on Unstop. This page stores nothing.</p></div>
-<nav><a href="#link">Your link</a><a href="#openings">Openings</a><a href="#texts">Texts</a><a href="#poster-info">Poster</a><a href="#count">What counts</a><a href="#fair">Fair play</a><a href="#table">Table</a><a href="#report">Sample report</a></nav></header>
+<nav><a href="#link">Your link</a><a href="#quiz">Quizzes</a><a href="#openings">Openings</a><a href="#texts">Texts</a><a href="#poster-info">Poster</a><a href="#count">What counts</a><a href="#fair">Fair play</a><a href="#table">Table</a><a href="#report">Sample report</a></nav></header>
 <main>
 <h2 id="link">Your link</h2><p>It opens the start page of Stuket, a free search for jobs and internships in India.</p><div class="box" id="mylink"></div><button data-copy="mylink">Copy link</button>
 <h3>A link to one job works better</h3><p>In our experience, people sign up more often when they see one job that fits them. Pick a job that fits your class on stuket.in, copy its address and paste it here.</p>
 <label for="any">Address of a page on stuket.in</label><input id="any" inputmode="url" placeholder="https://stuket.in/jobs/..."><p class="hint" id="anyhint"></p><div class="box" id="anylink" hidden></div><button data-copy="anylink" id="anybtn" hidden>Copy link</button>
+<h2 id="quiz">Free quizzes with a certificate</h2><p>Ten questions, about three minutes, and a certificate at once. For the certificate people need a free Stuket account, and a new account made through this link counts for your team. <a href="https://stuketindia.github.io/quiz/" target="_blank" rel="noopener">Try one yourself</a> first.</p>
+<label for="topic">Which quiz?</label><select id="topic"></select><div class="box" id="q1" style="margin-top:14px"></div><button data-copy="q1">Copy text</button><button data-copy="q2">Copy quiz link</button><span id="q2" hidden></span>
+<p>Pictures and more texts are on <a id="kit" href="https://stuketindia.github.io/quiz/kit/" target="_blank" rel="noopener">our page with material to share</a>, with your code in the links. Please add the line in brackets there too. Does a quiz work better than a job link in your class? That's a good question for your one page.</p>
 <h2 id="openings">Openings by course</h2><p id="checked"></p><div id="lists"></div>
 <h2 id="texts">Texts for class groups</h2><p>Change them so they sound like you. The line in brackets stays: people should know that you take part in a challenge.</p>
 <h3>For any class</h3><div class="box" id="t1"></div><button data-copy="t1">Copy text</button>
@@ -38,8 +41,8 @@ footer{max-width:820px;margin:60px auto 40px;padding:20px 20px 0;border-top:1px 
 <h3>For the final year</h3><div class="box" id="t3"></div><button data-copy="t3">Copy text</button>
 <h2 id="poster-info">Poster</h2><p>One A4 page with your own QR code. Print it or save it as a PDF. Put it up only where your college allows it, and scan it once with your phone before you print more.</p><button id="print">Print poster</button>
 <h2 id="count">What counts</h2><ul>
-<li>One new free account that a person makes for themself, with their own confirmed mail address or Google account.</li>
-<li>The account has to be made in the same browser tab that your link opened. If somebody opens your link in one app and signs up later somewhere else, we can't see your code.</li>
+<li>One new free account that a person makes for themself, with their own confirmed mail address or Google account, through your link to stuket.in or to a quiz.</li>
+<li>The account has to be made in the same browser tab that your link opened. With a quiz, it's the sign-up page that the quiz opens. If somebody opened a quiz through another link before, that first link counts. If somebody opens your link in one app and signs up later somewhere else, we can't see your code.</li>
 <li>If Google's sign-in doesn't open inside an app, they can use the code by mail, or open your link in their browser first and sign up there.</li>
 <li>The accounts of your own team don't count.</li>
 <li>We count on our server. You see only numbers, never names or mail addresses.</li></ul>
@@ -62,6 +65,9 @@ footer{max-width:820px;margin:60px auto 40px;padding:20px 20px 0;border-top:1px 
 <section id="poster" aria-hidden="true"><div class="top"><img src="mark.png" alt="">Stuket</div><h1>Internship?<br>First job?<br>Search here first.</h1><p class="sub">Jobs and internships across India, in one free search.</p><div class="scan"><div class="qr" id="qr"></div><div><b>Scan it, or open stuket.in</b><p>You can search without an account. With a free account, new matches come by mail once a day.</p></div></div><p class="foot">Put up by team <span id="pcode"></span> in the Stuket Growth Challenge 2027. Stuket doesn't promise a job. Never pay anyone for a job.</p></section>
 <script>
 const $=i=>document.getElementById(i),T=c=>`utm_source=growth&utm_medium=team&utm_campaign=growth27&utm_content=${c}`;let code='',jobs=null;
+const QZ=[['ai','AI basics','Free AI quiz: 10 questions, about 3 minutes, no coding.','Do you know when a chatbot makes things up?'],['python','Python basics','Free Python quiz: 10 questions for beginners, about 3 minutes.','Can you read a line of Python?'],['interview','CV and interview','Free CV and interview quiz: 10 questions about what recruiters and hiring software look at, about 3 minutes.','Do you know what hiring software does with your CV?'],['english','English for the interview','Free English quiz: 10 questions about interviews and work mails, about 3 minutes.','Which sentence would you say in an interview?'],['rights','Your rights at work','Free quiz about your rights at work in India: 10 questions, about 3 minutes.','Would you know if your firm took too much from your salary?'],['accounts','Accounting and GST basics','Free accounting and GST quiz: 10 questions, about 3 minutes.','Do you know which GST goes on a bill to another state?'],['excel','Excel for office jobs','Free Excel quiz: 10 questions from everyday office work, about 3 minutes.','Do you know what Excel does with an empty cell?'],['marketing','Digital marketing basics','Free digital marketing quiz: 10 questions for beginners, about 3 minutes.','Do you know when an ad on Google costs money?'],['computer','Computer and online safety','Free computer quiz: 10 questions about Excel, passwords and online fraud, about 3 minutes.','Would you spot a fake call from the bank?'],['aptitude','Aptitude and reasoning','Free aptitude quiz: 10 questions like in placement tests, about 3 minutes.','How good are you at percent, series and logic?']];
+const ref=()=>'?ref=g-'+(code||'YOURCODE').toLowerCase();
+function quiz(){const [k,,t]=QZ[$('topic').selectedIndex]||QZ[0],u=`https://stuketindia.github.io/quiz/${k}/${ref()}`;$('q1').textContent=`${t} Pass with 6 of 10 and your certificate is there at once. Any degree, 18 or older. For the certificate you need a free Stuket account.\n${u}\n${SAY}`;$('q2').textContent=u;$('kit').href='https://stuketindia.github.io/quiz/kit/'+(code?ref():'')}
 const link=(p='')=>`https://stuket.in/${p}${p.includes('?')?'&':'?'}${T(code||'YOURCODE')}`,SAY='(We take part in the Stuket Growth Challenge.)';
 function anyLink(){const v=$('any').value.trim(),h=$('anyhint');let u=null;$('anylink').hidden=$('anybtn').hidden=true;h.textContent='';h.className='hint';if(!v)return;
  try{u=new URL(/^https?:/.test(v)?v:'https://'+v)}catch{}
@@ -70,7 +76,7 @@ function anyLink(){const v=$('any').value.trim(),h=$('anyhint');let u=null;$('an
  $('anylink').textContent=link(u.pathname.slice(1)+(q?'?'+q:''));$('anylink').hidden=$('anybtn').hidden=false}
 function draw(){const raw=$('code').value.toUpperCase().replace(/\s/g,''),ok=/^[A-Z0-9]{4,12}$/.test(raw),h=$('hint');code=ok?raw:'';
  h.className=raw&&!ok?'hint bad':'hint';h.textContent=raw&&!ok?'The code needs 4 to 12 letters and numbers, nothing else.':ok?`Everything below now carries the code ${raw}.`:'4 to 12 letters and numbers, no spaces. Use exactly the code you registered with on Unstop. This page stores nothing.';
- $('mylink').textContent=link();
+ $('mylink').textContent=link();quiz();
  $('t1').textContent=`Looking for an internship or a first job? Stuket puts openings from all over India into one free search. You can look without an account. With a free account, new matches come by mail once a day.\n${link()}\n${SAY}`;
  $('t2').textContent=`Internships in India on one page. Add your city and your field. It's free, and you can look without an account.\n${link('jobs?countries=in&employment_type=internship')}\n${SAY}`;
  $('t3').textContent=`These openings accept people with no experience. A free account also keeps track of where you applied.\n${link('jobs?countries=in&experience_years_max=0')}\n${SAY}`;
@@ -82,7 +88,7 @@ function draw(){const raw=$('code').value.toUpperCase().replace(/\s/g,''),ok=/^[
  anyLink()}
 document.addEventListener('click',async e=>{const b=e.target.closest('button[data-copy]');if(!b)return;const t=$(b.dataset.copy).textContent,o=b.textContent;try{await navigator.clipboard.writeText(t)}catch{const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();document.execCommand('copy');a.remove()}b.textContent='Copied';setTimeout(()=>b.textContent=o,1500)});
 $('print').onclick=()=>{const q=qrcode(0,'M');q.addData(link());q.make();$('qr').innerHTML=q.createSvgTag({cellSize:4,margin:0,scalable:true});document.body.classList.add('poster');window.print();document.body.classList.remove('poster')};
-$('code').oninput=draw;$('any').oninput=anyLink;
+for(const q of QZ)$('topic').append(new Option(q[1]));$('topic').onchange=quiz;$('code').oninput=draw;$('any').oninput=anyLink;
 const get=f=>fetch(f,{cache:'no-cache'}).then(r=>r.json());
 get('jobs.json').then(j=>{jobs=j;$('checked').textContent=`We opened every original ad on ${j.checked}, and none of them asks for a fee. Openings can close any day, so open a link before you share it.`;draw()}).catch(()=>{$('checked').textContent="The list didn't load. Please reload the page."});
 get('table.json').then(t=>{const s=$('standings');if(!t.rows.length){s.innerHTML='<p>The table comes here every Monday, by team code. There are no numbers yet.</p>';return}const p=document.createElement('p');p.textContent=`Accounts up to ${t.date}, by team code.`;const tb=document.createElement('table');tb.innerHTML='<tr><th>Place</th><th>Team</th><th class="n">Accounts</th></tr>';for(const r of t.rows){const tr=document.createElement('tr');for(const [i,x] of r.entries()){const d=document.createElement('td');d.textContent=x;if(i==2)d.className='n';tr.append(d)}tb.append(tr)}s.append(p,tb)}).catch(()=>{$('standings').textContent="The table didn't load. Please reload the page."});
