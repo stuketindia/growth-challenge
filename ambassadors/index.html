@@ -27,7 +27,7 @@ footer{max-width:820px;margin:60px auto 40px;padding:20px 20px 0;border-top:1px 
 <header><div class="top"><img src="../mark.png" alt="">Stuket</div><h1>Campus ambassadors: start here</h1>
 <p class="lead">Tell your classmates about Stuket, a free search for jobs and internships in India. Get your link here, register it, and you can start.</p>
 <p>It's voluntary: no pay, no fixed hours and no target you have to reach. You can stop any day. It isn't a job or an internship. You need to be a student, 18 or older, at any college in India.</p>
-<nav><a href="#code-h">1. Your code</a><a href="#register">2. Register it</a><a href="#share">3. Share</a><a href="#first">Easiest start</a><a href="#rewards">Rewards</a><a href="#rules">Rules</a><a href="#count">How we count</a></nav></header>
+<nav><a href="#code-h">1. Your code</a><a href="#register">2. Register it</a><a href="#share">3. Share</a><a href="#first">Easiest start</a><a href="#number">Your number</a><a href="#rewards">Rewards</a><a href="#rules">Rules</a><a href="#count">How we count</a></nav></header>
 <main>
 <h2 class="s" id="code-h"><span class="step">1</span>Get your code</h2>
 <div class="code" style="margin-top:0"><div id="ask"><label for="short">Short form of your college</label><div class="row"><input id="short" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="20" placeholder="for example vssut" aria-describedby="hint"><button id="make">Get my code</button></div><p class="hint bad" id="err" role="alert"></p>
@@ -49,22 +49,23 @@ Write the full name of our college in "Organization Name", or it doesn't count f
 https://unstop.com/o/4iwyaRL?ref=col5BD6E
 (I'm a Stuket campus ambassador.)</div><button data-copy="t4" data-free>Copy text</button>
 <p><b>The quiz counts for your college, not for your own number.</b> An account counts for you only when it was made through your own link.</p>
+<h2 id="number">Your number</h2><p class="box" id="num" role="status" style="white-space:normal">The first numbers come on Monday, 4 January 2027.</p>
 <h2 id="rewards">How we say thank you</h2><div class="scroll"><table><tr><td>10 sign-ups</td><td>A certificate with your name, your college and the number of sign-ups</td></tr><tr><td>50 sign-ups</td><td>One month of Stuket Pro, free</td></tr><tr><td>100 sign-ups</td><td>Three months of Stuket Pro, free, instead of the one month</td></tr><tr><td>250 sign-ups</td><td>A recommendation letter from the founder, after a short talk</td></tr></table></div>
 <p>There is no cash reward. We mail you when your free months start. Sign-ups count until 31 January 2027.</p>
 <h2 id="rules">The rules</h2><ul>
-<li>Say openly that you're a Stuket campus ambassador.</li><li>No spam: no messages to strangers, and no posts where they aren't wanted.</li><li>No fake accounts, no accounts made for other people, and no paying people to sign up.</li><li>Never promise anyone a job, an interview or a salary. Never ask anyone for money.</li><li>Don't collect or share other people's CVs, names or phone numbers.</li><li>You're a volunteer. Don't sign or speak for Stuket.</li></ul>
+<li>Say openly that you're a Stuket campus ambassador.</li><li>One person, one code.</li><li>No spam: no messages to strangers, and no posts where they aren't wanted.</li><li>No fake accounts, no accounts made for other people, and no paying people to sign up.</li><li>Never promise anyone a job, an interview or a salary. Never ask anyone for money.</li><li>Don't collect or share other people's CVs, names or phone numbers.</li><li>You're a volunteer. Don't sign or speak for Stuket.</li></ul>
 <p>We look at unusual numbers before we send a certificate. Fake accounts don't count, and whoever makes them has to leave.</p>
 <h2 id="count">How we count</h2><ul>
 <li>One new free account, made by a person for themself through your link, counts as one sign-up.</li>
 <li>It has to be made in the same browser that opened your link. If somebody opens the link inside one app and signs up later somewhere else, we can't see your code.</li>
 <li>If Google's sign-in doesn't open inside an app, they can use the code by mail, or open your link in their browser first.</li>
-<li>Once a week we mail you your number. You see only numbers, never who signed up. If yours looks wrong, write to us.</li></ul>
+<li>Every Monday your number is on this page, under your code. If it has gone up, we usually mail you too. You see only numbers, never who signed up. If yours looks wrong, write to us.</li></ul>
 <h2>Your data</h2><p>We use what you write in the form only to run this programme. Only our small team sees it, with the tools we work with: Google Forms, our mailbox and an AI assistant. To have it deleted, write to <a href="mailto:hello@stuket.in">hello@stuket.in</a>.</p>
 </main>
 <footer>Stuket campus ambassadors, January 2027. Questions: <a href="mailto:hello@stuket.in">hello@stuket.in</a>. Taking part is free and no promise of a job. QR codes: qrcode-generator by Kazuhiko Arase, MIT licence.</footer>
 <section id="poster" aria-hidden="true"><div class="top"><img src="../mark.png" alt="">Stuket</div><h1>Internship?<br>First job?<br>Search here first.</h1><p class="sub">Jobs and internships across India, in one free search.</p><div class="scan"><div class="qr" id="qr"></div><div><b>Scan it, or open stuket.in</b><p>You can search without an account. With a free account, new matches come by mail once a day.</p></div></div><p class="foot">Put up by a Stuket campus ambassador (<span id="pcode"></span>). Stuket doesn't promise a job. Never pay anyone for a job.</p></section>
 <script>
-const $=i=>document.getElementById(i),FORM="https://docs.google.com/forms/d/e/1FAIpQLScfQaQX1QhTJkEESZD8wFhNieQ4F21zb9TVWEcc4BL-2LMAww/viewform",ENTRY="entry.1667954432",OK=/^[a-z0-9]{2,12}-[0-9]{4}$/,KEY='stuket-ambassador';let code='';
+const $=i=>document.getElementById(i),FORM="https://docs.google.com/forms/d/e/1FAIpQLScfQaQX1QhTJkEESZD8wFhNieQ4F21zb9TVWEcc4BL-2LMAww/viewform",ENTRY="entry.1667954432",OK=/^[a-z0-9]{2,12}-[0-9]{4}$/,KEY='stuket-ambassador';let code='',nums=null;
 const keep=v=>{try{v?localStorage.setItem(KEY,v):localStorage.removeItem(KEY)}catch{}},kept=()=>{try{return localStorage.getItem(KEY)||''}catch{return''}};
 const link=(p='',m='link')=>`https://stuket.in/${p}${p.includes('?')?'&':'?'}utm_source=ambassador&utm_medium=${m}&utm_campaign=${code||'YOUR-CODE'}`,SAY="(I'm a Stuket campus ambassador.)";
 const svg=t=>{const q=qrcode(0,'M');q.addData(t);q.make();return q.createSvgTag({cellSize:4,margin:0,scalable:true})};
@@ -80,7 +81,9 @@ function draw(){$('have').hidden=!code;$('ask').hidden=!!code;
  $('t1').textContent=`Looking for an internship or a first job? Stuket puts openings from all over India into one free search. You can look without an account. With a free account, new matches come by mail once a day.\n${link()}\n${SAY}`;
  $('t2').textContent=`Internships in India on one page. Add your city and your field. It's free, and you can look without an account.\n${link('jobs?countries=in&employment_type=internship')}\n${SAY}`;
  $('qrbox').hidden=!code;if(code)$('qrbox').innerHTML=svg(link('','poster'));
- document.querySelectorAll('button[data-copy]:not([data-free]),#print').forEach(b=>b.disabled=!code);anyLink()}
+ document.querySelectorAll('button[data-copy]:not([data-free]),#print').forEach(b=>b.disabled=!code);number();anyLink()}
+function number(){const n=$('num');if(!nums||!nums.date)return;const v=nums.codes[code];
+ n.textContent=!code?`Get or type your code in step 1, then you see your number of ${nums.date} here.`:v==null?`${code} wasn't registered yet on ${nums.date}. If you've sent the form since then, you're in the next list, on Monday.`:`${code}: ${v} sign-up${v==1?'':'s'} up to ${nums.date}.`}
 function make(){const s=$('short').value.toLowerCase().replace(/[^a-z0-9]/g,'');
  if(s.length<2||s.length>12){$('err').textContent='The short form needs 2 to 12 letters or numbers, for example vssut.';return}
  $('err').textContent='';
@@ -91,4 +94,5 @@ document.querySelectorAll('.other').forEach(a=>a.onclick=e=>{e.preventDefault();
 document.addEventListener('click',async e=>{const b=e.target.closest('button[data-copy]');if(!b)return;const t=$(b.dataset.copy).textContent,o=b.dataset.o||(b.dataset.o=b.textContent);try{await navigator.clipboard.writeText(t)}catch{const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();document.execCommand('copy');a.remove()}b.textContent='Copied';setTimeout(()=>b.textContent=o,1500)});
 $('print').onclick=()=>{$('qr').innerHTML=svg(link('','poster'));document.body.classList.add('poster');window.print();document.body.classList.remove('poster')};
 const c=(new URLSearchParams(location.search).get('code')||kept()).toLowerCase();if(OK.test(c))code=c;draw();
+fetch('numbers.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{nums=j;number()}).catch(()=>{});
 </script></body></html>
