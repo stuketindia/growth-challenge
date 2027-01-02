@@ -55,6 +55,7 @@ footer{max-width:820px;margin:60px auto 40px;padding:20px 20px 0;border-top:1px 
 <p><a class="go off" id="dp" href="#code-h" target="_blank" rel="noopener">Get your code first</a></p>
 <p>Say openly that the certificate needs a free Stuket account, and that this is a quiz by Stuket, not an official or government quiz. Don't write that your college or its NSS unit runs the quiz, unless they've agreed to that.</p>
 <h2 id="quiz">Share any other quiz</h2><p>There are eleven more topics, from AI to Excel and CCC practice. <a href="https://stuketindia.github.io/quiz/" target="_blank" rel="noopener">Try one yourself</a> first, so you know what you're sharing.</p>
+<p><b>Somebody with an empty CV?</b> Send them <a href="https://stuketindia.github.io/free-certificate-for-resume/" id="certl" target="_blank" rel="noopener">this page</a>: which quiz fits which CV, and how to write the certificate there. Opened from here, its address carries your code, so copy it from there.</p>
 <p><b>It counts for you by itself.</b> For the certificate people need a free Stuket account. Whoever makes a new one through your quiz link is one sign-up for you.</p>
 <p>Change the texts so they sound like you, but please leave the line in brackets in. Post only in groups where it's allowed, and only once in each.</p>
 <label for="topic">Which quiz?</label><select id="topic"></select>
@@ -129,7 +130,7 @@ function hal(){if(!$('today'))return;const hi=$('hl').value==='hi',v=$('hq').val
  $('h1t').textContent=t+'\n'+SAY;
  const q=$('hpic'),a=q.firstChild,i=a.firstChild;q.hidden=PM.pic[pic]<DAY;if(!q.hidden){a.href=i.src=pic;a.download='stuket-'+pic;i.alt='Picture for this text, with the numbers of 2 January 2027 from the official portal'}}
 if(!PQ.length||DAY>20)$('today').remove();else{$('hq').append(new Option('Everyone, all qualifications','all'),...PQ.map(c=>new Option(c[1],c[0])));$('hq').onchange=hal}
-function draw(){$('kit').href='https://stuketindia.github.io/quiz/kit/'+(code?'?ref='+code:'');$('have').hidden=!code;$('ask').hidden=!!code;
+function draw(){$('certl').href='https://stuketindia.github.io/free-certificate-for-resume/'+(code?'?from='+code:'');$('kit').href='https://stuketindia.github.io/quiz/kit/'+(code?'?ref='+code:'');$('have').hidden=!code;$('ask').hidden=!!code;
  $('mycode').textContent=code;$('mylink').textContent=qlink();$('pcode').textContent=code;
  const f=$('form');f.className=code?'go':'go off';f.href=code?`${FORM}?usp=pp_url&${ENTRY}=${code}`:'#code-h';f.textContent=code?`Register ${code}`:'Get your code first';
  $('t1').textContent=`Looking for an internship or a first job? Stuket puts openings from all over India into one free search. You can look without an account. With a free account, new matches come by mail once a day.\n${link()}\n${SAY}`;
