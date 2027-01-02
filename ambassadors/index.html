@@ -29,6 +29,11 @@ footer{max-width:820px;margin:60px auto 40px;padding:20px 20px 0;border-top:1px 
 <p>It's a voluntary student project next to your studies: no pay, no fixed hours and no target you have to reach. You can stop any day. You need to be a student, 18 or older, at any college in India.</p>
 <nav><a href="#code-h">1. Your code</a><a href="#register">2. Register it</a><a href="#weeks">Your four weeks</a><a href="#share">3. Start with a quiz</a><a href="#quiz">Other quizzes</a><a href="#jobs">Jobs</a><a href="#poster-h">Poster</a><a href="#contest">College contest</a><a href="#number">Your number</a><a href="#rewards">Rewards</a><a href="#rules">Rules</a><a href="#count">How we count</a></nav></header>
 <main>
+<div id="today"><h2 id="today-h" style="margin-top:36px">Share this now: 20 paid internships for B.A. graduates</h2><p>HAL's aircraft factory in Nashik is looking for B.A. graduates through the government's PM Internship Scheme. It's for the arts and commerce groups of your own college. Send it yourself, once in each group, and only where the group allows it. The last date is 16 January.</p>
+<div style="max-width:300px;margin-bottom:14px"><label for="hl">Language</label><select id="hl"><option value="en">English</option><option value="hi">हिंदी (Hindi)</option></select></div>
+<div class="box" id="h1t"></div><p class="hint" id="hneed" style="margin:0 0 12px">Get your code in step 1 first. Then your own link is in the text.</p><button data-copy="h1t">Copy text</button>
+<p><a href="hal-nashik.png" download="hal-nashik.png"><img src="hal-nashik.png" width="1080" height="1080" alt="20 places, 0 applied. Paid internship for B.A. graduates at HAL's aircraft factory in Nashik. Seen on the official portal on 2 January 2027, 5:30 am." style="display:block;width:100%;max-width:300px;height:auto;border:1px solid var(--line);border-radius:14px;margin-bottom:8px">Save the picture</a></p>
+<p>It's an internship, not a job, and nobody can promise a place. Applying is free, and only on the official portal, pminternship.mca.gov.in. Whoever makes a new Stuket account through the jobs links on that page counts for you.</p></div><script>if(Date.now()>Date.parse('2027-01-16T18:00:00+05:30'))document.getElementById('today').remove()</script>
 <h2 class="s" id="code-h"><span class="step">1</span>Get your code</h2>
 <div class="code" style="margin-top:0"><div id="ask"><label for="short">Short form of your college</label><div class="row"><input id="short" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="20" placeholder="for example vssut" aria-describedby="hint"><button id="make">Get my code</button></div><p class="hint bad" id="err" role="alert"></p>
 <p class="hint" id="hint" role="status">2 to 12 letters or numbers. Please don't use your own name: everyone who gets your link can read the code. <a href="#" class="other">I already have a code</a></p></div>
@@ -113,12 +118,14 @@ function anyLink(){const v=$('any').value.trim(),h=$('anyhint');let u=null;$('an
  if(!code){h.textContent='Get your code first, in step 1.';h.className='hint bad';return}
  [...u.searchParams.keys()].filter(k=>k.startsWith('utm_')).forEach(k=>u.searchParams.delete(k));const q=u.searchParams.toString();
  $('anylink').textContent=link(u.pathname.slice(1)+(q?'?'+q:''));$('anylink').hidden=$('anybtn').hidden=false}
+function hal(){if(!$('today'))return;const hi=$('hl').value==='hi',u=`https://stuketindia.github.io/pm-internship/${hi?'hi/':''}?from=${code||'YOUR-CODE'}`;$('hneed').hidden=!!code;
+ $('h1t').textContent=hi?`B.A. पास हैं या आख़िरी साल में, और उम्र 18 से 25 साल है? नासिक में HAL की विमान फ़ैक्ट्री में B.A. वालों के लिए 20 पेड इंटर्नशिप हैं: छह महीने, हर महीने ₹9,000। 2 जनवरी को सुबह 5:30 बजे तक किसी ने अप्लाई नहीं किया था।\nआख़िरी तारीख़ 16 जनवरी है। सात छोटे सवालों में देखिए कि आप आवेदन कर सकते हैं या नहीं:\n${u}\n${SAY}`:`B.A. graduate or in your final year, and 18 to 25? HAL's aircraft factory in Nashik has 20 paid internships for B.A. graduates: six months, ₹9,000 a month. On 2 January at 5:30 in the morning, nobody had applied yet.\nThe last date is 16 January. Seven short questions show you whether you may apply:\n${u}\n${SAY}`}
 function draw(){$('kit').href='https://stuketindia.github.io/quiz/kit/'+(code?'?ref='+code:'');$('have').hidden=!code;$('ask').hidden=!!code;
  $('mycode').textContent=code;$('mylink').textContent=qlink();$('pcode').textContent=code;
  const f=$('form');f.className=code?'go':'go off';f.href=code?`${FORM}?usp=pp_url&${ENTRY}=${code}`:'#code-h';f.textContent=code?`Register ${code}`:'Get your code first';
  $('t1').textContent=`Looking for an internship or a first job? Stuket puts openings from all over India into one free search. You can look without an account. With a free account, new matches come by mail once a day.\n${link()}\n${SAY}`;
  $('t2').textContent=`Internships in India on one page. Add your city and your field. It's free, and you can look without an account.\n${link('jobs?countries=in&employment_type=internship')}\n${SAY}`;
- quiz();days();
+ quiz();days();hal();
  $('qrbox').hidden=!code;if(code)$('qrbox').innerHTML=svg(qlink('ai','-p'));
  document.querySelectorAll('button[data-copy]:not([data-free]),#print').forEach(b=>b.disabled=!code);number();lists();anyLink()}
 function lists(){if(!jobs)return;const L=$('lists');L.textContent='';let n=0;for(const [k,v] of Object.entries(jobs.lists)){const d=document.createElement('details'),m=document.createElement('summary');m.textContent=`${k} (${v.length})`;d.append(m);
@@ -131,7 +138,7 @@ function make(){const s=$('short').value.toLowerCase().replace(/[^a-z0-9]/g,'');
  if(s.length<2||s.length>12){$('err').textContent='The short form needs 2 to 12 letters or numbers, for example vssut.';return}
  $('err').textContent='';
  const r=new Uint16Array(1);do crypto.getRandomValues(r);while(r[0]>=63000);code=`${s}-${1000+r[0]%9000}`;keep(code);draw()}
-$('make').onclick=make;$('short').onkeydown=e=>{if(e.key=='Enter')make()};$('any').oninput=anyLink;for(const q of QZ)$('topic').append(new Option(q[1]));$('topic').onchange=quiz;$('dq').onchange=$('dl').onchange=days;
+$('make').onclick=make;$('short').onkeydown=e=>{if(e.key=='Enter')make()};$('any').oninput=anyLink;for(const q of QZ)$('topic').append(new Option(q[1]));$('topic').onchange=quiz;$('dq').onchange=$('dl').onchange=days;if($('hl'))$('hl').onchange=hal;
 $('new').onclick=e=>{e.preventDefault();if(!confirm(`If you've already registered or shared ${code}, keep it: only a registered code counts. Make a new one?`))return;code='';keep('');draw();$('short').focus()};
 document.querySelectorAll('.other').forEach(a=>a.onclick=e=>{e.preventDefault();const v=(prompt('Type the code you have registered, for example vssut-4821')||'').trim().toLowerCase();if(!v)return;if(!OK.test(v)){alert('A code looks like this: vssut-4821');return}code=v;keep(v);draw()});
 document.addEventListener('click',async e=>{const b=e.target.closest('button[data-copy]');if(!b)return;const t=$(b.dataset.copy).textContent,o=b.dataset.o||(b.dataset.o=b.textContent);try{await navigator.clipboard.writeText(t)}catch{const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();document.execCommand('copy');a.remove()}b.textContent='Copied';setTimeout(()=>b.textContent=o,1500)});
